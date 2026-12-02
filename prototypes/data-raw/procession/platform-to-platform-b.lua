@@ -29,41 +29,14 @@ return {
           0,
           0
         },
-        effect = {
-          relative_to = "pod",
-          style = "horizontal-stripe"
-        },
-        end_time = 290,
         frames = {
           {
-            effect_scale_min = 1.3,
-            timestamp = 0
+            opacity = 1,
+            timestamp = 50
           },
           {
-            effect_scale_max = 1.7,
-            timestamp = 0
-          },
-          {
-            effect_shift = {
-              0,
-              0
-            },
-            timestamp = 0
-          },
-          {
-            effect_shift = {
-              0,
-              3
-            },
-            timestamp = 400
-          },
-          {
-            effect_shift_rate = 0,
+            opacity = 0,
             timestamp = 150
-          },
-          {
-            effect_shift_rate = 1,
-            timestamp = 300
           }
         },
         graphic = {
@@ -71,11 +44,6 @@ return {
           type = "location-catalogue"
         },
         inherit_from = "procession-stars-bg",
-        is_cloud_effect_advanced = true,
-        mask_graphic = {
-          catalogue_id = 401,
-          type = "location-catalogue"
-        },
         name = "space paralax stars",
         pod_movement_strength = {
           0.8,

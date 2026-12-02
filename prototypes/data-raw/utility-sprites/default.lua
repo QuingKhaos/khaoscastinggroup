@@ -920,9 +920,9 @@ return {
     flags = {
       "icon"
     },
-    height = 64,
+    height = 128,
     priority = "medium",
-    width = 64
+    width = 128
   },
   close = {
     filename = "__core__/graphics/icons/close.png",
@@ -4263,9 +4263,9 @@ return {
     flags = {
       "icon"
     },
-    height = 64,
+    height = 128,
     priority = "medium",
-    width = 64
+    width = 128
   },
   entity_info_dark_background = {
     filename = "__core__/graphics/entity-info-dark-background.png",

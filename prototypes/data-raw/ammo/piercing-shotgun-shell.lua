@@ -7,6 +7,13 @@ return {
           source_effects = {
             {
               entity_name = "explosion-gunshot",
+              offsets = {
+                {
+                  0,
+                  -1
+                }
+              },
+              rotate_offsets = true,
               type = "create-explosion"
             }
           },

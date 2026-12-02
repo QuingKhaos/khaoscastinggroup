@@ -101,7 +101,12 @@ return {
           },
           {
             offset_rate = 0,
-            offset_rate_t = 1,
+            offset_rate_t = 0.43499999999999996,
+            timestamp = 300
+          },
+          {
+            offset_rate = 1.1599999999999999,
+            offset_rate_t = -0.16000000000000001,
             timestamp = 400
           },
           {
